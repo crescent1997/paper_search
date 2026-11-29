@@ -4,6 +4,30 @@ Vision-Language-Action（VLA）モデルにおけるKV cache再利用・visual t
 
 ## 更新履歴
 
+### 2026-11-30
+
+- **[HAMLET](2025-2510.00695-hamlet.md)** — cited: 未確認（52件は参考値）; ICLR 2026; 自動・Historical  
+  Moment tokenとmemory moduleを既存VLAに追加し履歴依存操作を改善する。追加fine-tuningが必要で、KV tensorの直接再利用ではない。
+
+※ 暫定要約を含む。原論文・実験表・付録の照合が未完了の箇所があり、要約・編集上の誤りの可能性がある。
+
+### 2026-11-29
+
+- **[REKI](2026-2610.22178-reki.md)** — cited: 未確認（ユーザー指定・閾値免除）; arXiv preprint; Historical  
+  Action Expert内のregister tokenのKVを観測間で保持し、flow matchingの反復でも再利用する。
+
+※ 暫定要約を含む。原論文・実験表・付録の照合が未完了の箇所があり、要約・編集上の誤りの可能性がある。
+
+### 2026-11-26
+
+- **[SpecPrune-VLA](2025-2509.05614-specprune-vla.md)** — cited: 56（alphaXiv参考値、再照合未完了）; ICML 2026（要約記載、再照合未完了）; 自動・Historical  
+  過去attentionと現在観測を利用したaction-aware token・layer pruning。追加学習不要。
+
+- **[RoboMME](2026-2603.04639-robomme.md)** — cited: 未確認; ICML 2026（要約記載、再照合未完了）; 自動・Historical  
+  長期操作に必要な時間・空間・物体・手続き記憶を評価するbenchmark。KV最適化そのものではない。
+
+※ 暫定要約を含む。原論文・実験表・付録の照合が未完了の箇所があり、要約・編集上の誤りの可能性がある。
+
 ### 2026-11-25
 
 - **[TRIAGE](2026-2610.34519-triage.md)** — cited: 未確認（今回のみユーザー承認により引用数条件免除）; arXiv preprint（採択未確認）; New  
