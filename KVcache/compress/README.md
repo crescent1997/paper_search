@@ -4,6 +4,11 @@
 
 ## 更新履歴
 
+### 2026-12-04
+
+- **[TaskPress](2026-2608.03276-taskpress.md)** — EMNLP 2026 Main; cited: 未確認（公式採択 fallback）。task guideとValue量子化scaleを用いたquery非依存のKV eviction。
+
+
 ### 2026-11-28
 
 - **[VisCache](2026-2608.24063-viscache.md)** — cited: 未確認; EMNLP 2026 Main（採択fallback）; 自動・Historical  
