@@ -4,6 +4,12 @@
 
 ## 更新履歴
 
+### 2026-12-04
+
+- **[Transition Overlap](2026-transition-overlap.md)** — Findings of EMNLP 2026; cited: 未確認（公式採択 fallback）。構築時に一時的な先行文脈を付加して非prefix KVの文脈誤差を抑える。
+- **[When KV Cache Reuse Fails](2026-2601.08343-kv-reuse-fails.md)** — ACL 2026 Main; cited: 未確認（公式採択 fallback）。候補間相互作用の欠落をJudge Consistency Rateで分析する。
+
+
 ### 2026-10-24
 
 - **[KVFlow](2025-2507.07400-kvflow.md)** — NeurIPS 2025 Main; cited: ★56（mlsanity収録範囲内）  
