@@ -4,6 +4,11 @@
 
 ## 更新履歴
 
+### 2026-12-06
+
+- **[The Pitfalls of KV Cache Compression](2026-pitfalls-of-kv-cache-compression.md)** — ACL 2026 Main; cited: 未確認（公式採択fallback）。複数指示の不均一な劣化とFair Evictionを分析（詳細実験の追記が必要）。
+
+
 ### 2026-12-04
 
 - **[TaskPress](2026-2608.03276-taskpress.md)** — EMNLP 2026 Main; cited: 未確認（公式採択 fallback）。task guideとValue量子化scaleを用いたquery非依存のKV eviction。
