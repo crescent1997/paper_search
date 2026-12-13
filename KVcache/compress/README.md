@@ -4,6 +4,12 @@
 
 ## 更新履歴
 
+### 2026-12-13
+
+- **[Behavior-Preserving KV Cache Compression](2026-2610.06479-behavior-preserving.md)** — EMNLP 2026 Main; cited: 未確認。出力分布への影響を近似してKV evictionを行う（暫定版・本文再照合が必要）。
+- **[SurrogateKV: Representation-Preserving KV Cache Compression for Long-Context LLMs](2026-surrogatekv.md)** — Findings of EMNLP 2026; cited: 未確認。連続領域の代理KVによる既存evictionの補完（暫定版・本文再照合が必要）。
+
+
 ### 2026-12-06
 
 - **[The Pitfalls of KV Cache Compression](2026-pitfalls-of-kv-cache-compression.md)** — ACL 2026 Main; cited: 未確認（公式採択fallback）。複数指示の不均一な劣化とFair Evictionを分析（詳細実験の追記が必要）。
