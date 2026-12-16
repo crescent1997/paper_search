@@ -242,3 +242,6 @@ Vision-Language-Action（VLA）モデルにおけるKV cache再利用・visual t
 - **Streaming / runtime optimization** — incremental prefill、cacheの配置・転送、action chunkの非同期実行などでlatencyと制御周期を改善する。
 
 同一論文は`compress` / `reuse` / `model` / `access`へ重複登録せず、必要に応じてカテゴリ間で相対リンクする。評価ではLIBERO・SIMPLER・実機でのtask success、CUDA/end-to-end latency、GPU memory、control frequency、追加学習要否を重視する。
+
+
+- [LongContextVLA (2026-12-02)](2026-2612.03534-longcontextvla.md) — 長大なvisual history、streaming prefix cache、並列reasoning。ユーザー指定・暫定版（全文未確認）。
