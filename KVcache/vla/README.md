@@ -4,6 +4,11 @@ Vision-Language-Action（VLA）モデルにおけるKV cache再利用・visual t
 
 ## 更新履歴
 
+### 2026-12-30
+
+- **[π₁（π1.0）](2026-pi1.md)** — cited: 未確認（ユーザー指定・引用数条件免除）; Physical Intelligence公式技術報告（査読採録未確認）; New  
+  Action-native事前学習、計画進捗と物体状態の長期テキスト記憶、階層的推論と非同期行動生成を統合する。Transformer KVの直接再利用とは区別する。
+
 ### 2026-11-30
 
 - **[HAMLET](2025-2510.00695-hamlet.md)** — cited: 未確認（52件は参考値）; ICLR 2026; 自動・Historical  
