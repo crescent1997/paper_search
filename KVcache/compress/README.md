@@ -4,6 +4,11 @@
 
 ## 更新履歴
 
+### 2026-12-30
+
+- **[xKV: Cross-Layer KV-Cache Compression via Aligned Singular Vector Extraction](2025-2503.18893-xkv.md)** — cited: 未確認（ICML 2026公式採択fallback）; 自動・Historical  
+  隣接層のKVを共有低ランク基底で圧縮し、選択的復元によってdecode時の計算・メモリアクセスを削減する。追加学習不要。
+
 ### 2026-12-13
 
 - **[Behavior-Preserving KV Cache Compression](2026-2610.06479-behavior-preserving.md)** — EMNLP 2026 Main; cited: 未確認。出力分布への影響を近似してKV evictionを行う（暫定版・本文再照合が必要）。
