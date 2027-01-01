@@ -4,6 +4,15 @@
 
 ## 更新履歴
 
+### 2027-01-01
+
+- **[CriticalKV](2025-2502.03805-criticalkv.md)** — ICML 2026 Main; cited: 未確認（公式採択fallback）; 自動・Historical  
+  attention出力摂動の上界に基づき、attention weightと射影後Value normでKVを二段階選択する。既存evictionの同一budgetにおける品質を改善。
+- **[ForesightKV](2026-2602.03203-foresightkv.md)** — ICML 2026 Main; cited: 未確認（公式採択fallback）; 自動・Historical  
+  Future attentionを使うGolden Evictionから小型scorerを学習し、低entropy tokenのloss急増を抑えるGRPOで長文reasoningの動的KV evictionを改善する。
+- **★ [KVzip](2025-2505.23416-kvzip.md)** — NeurIPS 2025 Main; cited: 76（Scholar Feed、2026-10-15の既存記録・最新値未確認）; 既存要約再照合・索引復旧  
+  Context再構成時のmax cross-attentionからKVを圧縮し、同一contextに対する多様なqueryで再利用する。再構成ablation記述を訂正。
+
 ### 2026-12-30
 
 - **[xKV: Cross-Layer KV-Cache Compression via Aligned Singular Vector Extraction](2025-2503.18893-xkv.md)** — cited: 未確認（ICML 2026公式採択fallback）; 自動・Historical  
