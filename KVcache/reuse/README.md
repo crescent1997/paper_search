@@ -4,6 +4,11 @@
 
 ## 更新履歴
 
+### 2027-01-01
+
+- **[KVzip（compressカテゴリの関連論文）](../compress/2025-2505.23416-kvzip.md)** — NeurIPS 2025 Main; 同一contextをquery非依存に圧縮し、複数requestで使い回す。主分類はcompress。異なるprefix間でのKV再配置・再計算とは区別する。
+
+
 ### 2026-12-04
 
 - **[Transition Overlap](2026-transition-overlap.md)** — Findings of EMNLP 2026; cited: 未確認（公式採択 fallback）。構築時に一時的な先行文脈を付加して非prefix KVの文脈誤差を抑える。
